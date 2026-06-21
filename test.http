@@ -1,0 +1,11 @@
+### TICKET 1 — Todos los sabores
+GET http://localhost:3000/sabores
+
+### TICKET 2 — Info del local
+GET http://localhost:3000/sabores/info
+
+### BONUS — Buscar sabor por ID
+GET http://localhost:3000/sabores/3
+
+### BONUS — ID que no existe (debe devolver error 404)
+GET http://localhost:3000/sabores/99
